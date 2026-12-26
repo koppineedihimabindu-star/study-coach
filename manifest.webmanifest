@@ -1,1 +1,23 @@
-{"name":"Study Coach 2027","short_name":"Study Coach","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f6fb","theme_color":"#17365b","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+
+{
+  "name": "Study Plan App",
+  "short_name": "Study Plan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
